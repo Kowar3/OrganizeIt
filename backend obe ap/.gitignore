@@ -123,3 +123,5 @@ $RECYCLE.BIN/
 *.vspscc
 *.cachefile
 *.localhistory/
+
+appsettings.*
