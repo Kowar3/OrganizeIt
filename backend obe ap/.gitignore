@@ -124,4 +124,5 @@ $RECYCLE.BIN/
 *.cachefile
 *.localhistory/
 
-appsettings.*
+appsettings.json
+appsettings.Development.json
